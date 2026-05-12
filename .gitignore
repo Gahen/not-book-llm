@@ -1,0 +1,8 @@
+.next
+.kilo
+.agents
+data
+.env
+uploads
+test-results
+node_modules
